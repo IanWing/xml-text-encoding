@@ -8,3 +8,11 @@
 
 # Generated output
 web/index.html linguist-generated=true
+
+# Hide documentations and vendor
+xerces/** linguist-vendored=true
+saxon/** linguist-vendored=true
+
+# Keep relevant JAR dependencies visible
+!xerces/**/*.jar linguist-vendored=false
+!saxon/**/*.jar linguist-vendored=false
