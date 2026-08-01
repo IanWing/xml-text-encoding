@@ -1,4 +1,10 @@
+# Main source files
+*.xml linguist-detectable=true
+*.xml linguist-documentation=false
 *.xml linguist-language=XML
+
+*.xsl linguist-detectable=true
 *.xsl linguist-language=XSLT
 
+# Generated output
 web/index.html linguist-generated=true
