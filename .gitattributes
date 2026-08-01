@@ -1,0 +1,3 @@
+*.xml linguist-language=XML
+*.xsl linguist-language=XSLT
+*.html linguist-language=HTML
