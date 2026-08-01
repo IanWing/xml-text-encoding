@@ -3,16 +3,17 @@
 *.xml linguist-documentation=false
 *.xml linguist-language=XML
 
-*.xsl linguist-detectable=true
 *.xsl linguist-language=XSLT
 
 # Generated output
 web/index.html linguist-generated=true
 
-# Hide documentations and vendor
-xerces/** linguist-vendored=true
-saxon/** linguist-vendored=true
+# Saxon: hide documentation
+saxon/doc/** linguist-documentation=true
+saxon/push/** linguist-vendored=true
 
-# Keep relevant JAR dependencies visible
-!xerces/**/*.jar linguist-vendored=false
-!saxon/**/*.jar linguist-vendored=false
+# Xerces: hide documentation
+xerces/docs/** linguist-documentation=true
+xerces/*.html linguist-documentation=true
+xerces/LICENSE*.html linguist-documentation=true
+xerces/samples/** linguist-vendored=true
