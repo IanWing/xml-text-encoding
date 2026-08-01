@@ -16,4 +16,3 @@ saxon/push/** linguist-vendored=true
 xerces/docs/** linguist-documentation=true
 xerces/*.html linguist-documentation=true
 xerces/LICENSE*.html linguist-documentation=true
-xerces/samples/** linguist-vendored=true
