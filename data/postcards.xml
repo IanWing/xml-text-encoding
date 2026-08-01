@@ -3,7 +3,8 @@
 <?xml-stylesheet type="text/xsl" href="style.xsl"?>
 <?xml-stylesheet type="text/css" href="stile.css"?>
 
-<teiCorpus version="3.3.0" xmlns="http://www.tei-c.org/ns/1.0">
+<teiCorpus version="3.3.0"
+    xmlns="http://www.tei-c.org/ns/1.0">
     <!-- HEADER DEL CORPUS -->
     <teiHeader>
         <fileDesc>
@@ -73,7 +74,7 @@
             </sourceDesc>
         </fileDesc>
     </teiHeader>
- 
+
     <!-- HEADER DELLA CARTOLINA 7694-180 -->
     <TEI xmlns="http://www.tei-c.org/ns/1.0">
         <teiHeader>
@@ -209,7 +210,7 @@
         <facsimile>
             <!-- FRONTE cartolina 180 -->
             <surfaceGrp>
-                <surface  type="fronte_cartolina">
+                <surface type="fronte_cartolina">
                     <graphic url="img/7694-180F.jpg"/>
                 </surface>
                 <!-- RETRO cartolina 180 -->
@@ -282,10 +283,14 @@
                             </stamp>
                             <stamp type="timbro">
                                 <mentioned>
-                                    <term>MOD</term><unclear reason="illegibile"/>
-                                    <term>FERRO</term><unclear reason="illegibile"/>
+                                    <term>MOD</term>
+                                    <unclear reason="illegibile"/>
+                                    <term>FERRO</term>
+                                    <unclear reason="illegibile"/>
                                 </mentioned>
-                                <date><unclear reason="illegibile"/></date>
+                                <date>
+                                    <unclear reason="illegibile"/>
+                                </date>
                                 <note>Il timbro è parzialmente leggibile in quanto è stato apposto oltre i bordi della cartolina.</note>
                             </stamp>
                         </p>
@@ -298,7 +303,7 @@
 
     <!-- HEADER DELLA SECONDA CARTOLINA -->
     <TEI xmlns="http://www.tei-c.org/ns/1.0">
-           <teiHeader>
+        <teiHeader>
             <fileDesc>
                 <titleStmt>
                     <title type="titolo">[Donna che scrive una lettera]</title>
@@ -411,7 +416,7 @@
                             <sex>F</sex>
                         </person>
                     </listPerson>
-                 </sourceDesc>
+                </sourceDesc>
             </fileDesc>
             <profileDesc>
                 <correspDesc>
@@ -447,7 +452,7 @@
                         <figDesc>
                             Una donna dai capelli rossi, illuminata dalla luce di una lampada da tavolo, è intenta a scrivere una lettera.
                             Sullo sfondo si intravede un mazzo di fiori, mentre il resto dello sfondo sfuma in nero.
-                    </figDesc>
+                        </figDesc>
                         <note>Nella parte centrale della cartolina è presente una macchia nera: propabilmente si tratta di una macchia di inchiostro. </note>
                     </figure>
                 </div>
@@ -476,7 +481,7 @@
                         <closer>
                             <signed>
                                     Tuo
-                                    <persName>Giovannino</persName>
+                                <persName>Giovannino</persName>
                             </signed>
                         </closer>
                     </div>
@@ -485,7 +490,7 @@
                             <s>Vistato dall'
                                 <orgName>Ufficio Revisione Stampa di
                                     <placeName>Milano</placeName>
-                            </orgName>
+                                </orgName>
                             </s>
                             <s>N. 68 -4</s>
                             <s>900-4</s>
@@ -503,7 +508,9 @@
                                 <mentioned>
                                     <unclear reason="illegibile"/>
                                 </mentioned>
-                                <date><unclear reason="illegibile"/></date>
+                                <date>
+                                    <unclear reason="illegibile"/>
+                                </date>
                                 <note>Il timbro è quasi totalmente illeggibile a causa di pesanti sbavature dell'inchiostro.</note>
                             </stamp>
                         </p>
@@ -667,7 +674,7 @@
                     </figure>
                     <head>
                         <s>Angelo dall'oca bianca: Piazza delle erbe a Verona</s>
-                        <s>(<placeName>Venezia</placeName>, Galleria d'Arte Moderna).</s>
+                        <s>(                            <placeName>Venezia</placeName>, Galleria d'Arte Moderna).</s>
                     </head>
                 </div>
                 <div type="retro">
@@ -703,7 +710,8 @@
                         <ab>
                             <s>Cartolina Postale</s>
                             <s>Carte Postale</s>
-                            <s>Edizioni<orgName>E. Schenone&amp;C.</orgName></s>
+                            <s>Edizioni<orgName>E. Schenone&amp;C.</orgName>
+                            </s>
                             <s>
                                 <address>
                                     <addrLine>Viale Magenta n.10
@@ -729,10 +737,13 @@
                             </stamp>
                             <stamp type="timbro">
                                 <mentioned>
-                                    <term>MODE</term><unclear reason="illegibile"/>
-                                    <term>FERROVI</term><unclear reason="illegibile"/>
+                                    <term>MODE</term>
+                                    <unclear reason="illegibile"/>
+                                    <term>FERROVI</term>
+                                    <unclear reason="illegibile"/>
                                 </mentioned>
-                                <date>29-6-<unclear reason="illegibile"/></date>
+                                <date>29-6-<unclear reason="illegibile"/>
+                                </date>
                                 <note>Il timbro è parzialmente leggibile a causa di inchiostro totalmente scolorito.</note>
                             </stamp>
                         </p>
