@@ -386,7 +386,7 @@
         </p>
     </xsl:template>
 
-    <xsl:template match="//tei:dateLine">
+    <xsl:template match="tei:dateline">
         <xsl:value-of select="." />
     </xsl:template>
 
