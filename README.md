@@ -11,6 +11,8 @@ The goal of the project is to demonstrate how a historical source can be transfo
 
 *TEI XML* → *Validation* → *XSLT Transformation* → *HTML Publication*
 
+![TEI XML to XSLT to HTML pipeline for postcard 7694-180](docs/pipeline.png)
+
 The expected result is a browsable web edition of the postcards, where each postcard can be explored through:
 
 - Front and back images;
@@ -34,6 +36,9 @@ The expected result is a browsable web edition of the postcards, where each post
 │   ├── index.html          # Generated output
 │   ├── css/
 │   └── js/
+│
+├── docs/
+│   └── pipeline.png        # README preview image
 │
 └── README.md
 ``` 
