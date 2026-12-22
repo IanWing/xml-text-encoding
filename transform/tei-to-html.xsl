@@ -398,23 +398,20 @@
     <!-- Istruzioni per gli unclear -->
     <xsl:template match="//tei:date">
         Data:
-        <xsl:value-of select="." />
-        <xsl:if test="//tei:date = ''">
-            &lt;<i>Illegibile</i>&gt;
-        </xsl:if>
+        <xsl:apply-templates />
     </xsl:template>
 
     <xsl:template match="//tei:mentioned">
         Testo:
-        <xsl:if test="not(tei:term)">
-            &lt;<i>Illegibile</i>&gt;
-        </xsl:if>
-        <xsl:for-each select='tei:term'>
-            <xsl:value-of select="." />
-            <xsl:if test="//tei:unclear = ''">
-                &lt;<i>Illegibile</i>&gt;
-            </xsl:if>
-        </xsl:for-each>
+        <xsl:apply-templates select="tei:term | tei:unclear" />
+    </xsl:template>
+
+    <xsl:template match="tei:term">
+        <xsl:value-of select="." />
+    </xsl:template>
+
+    <xsl:template match="tei:unclear">
+        &lt;<i>Illegibile</i>&gt;
     </xsl:template>
 
     <xsl:template match="//tei:msIdentifier">
