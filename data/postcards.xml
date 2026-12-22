@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE teiCorpus SYSTEM "tei_all.dtd">
-<?xml-stylesheet type="text/xsl" href="style.xsl"?>
-<?xml-stylesheet type="text/css" href="stile.css"?>
 
 <teiCorpus version="3.3.0"
     xmlns="http://www.tei-c.org/ns/1.0">
