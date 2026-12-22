@@ -59,7 +59,7 @@ This repository includes the tool used for XML validation and HTML generation (X
     The XML document can be validated against the TEI DTD using **Xerces**.
 
     ```
-    java -cp "xerces/*" sax.SAXCount -v data/postcards.xml
+    java -cp "xerces/*" sax.Counter -v data/postcards.xml
     ```
     A successful validation confirms that the document follows the structure and element definitions declared by the TEI DTD.
 
